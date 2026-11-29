@@ -64,7 +64,7 @@ def usd(x, signed=True):
     a = abs(x)
     for unit, size in (("B", 1e9), ("M", 1e6), ("K", 1e3)):
         if a >= size:
-            return f"{sign}${a / size:,.2f}{unit}"
+            return f"{sign}${a / size:.2f} {unit}"
     return f"{sign}${a:,.0f}"
 
 
